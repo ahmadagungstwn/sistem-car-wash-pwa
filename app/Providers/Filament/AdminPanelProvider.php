@@ -55,7 +55,7 @@ class AdminPanelProvider extends PanelProvider
                 Authenticate::class,
             ])
             // ->topNavigation()
-            // ->spa()
+            ->spa()
             ->sidebarCollapsibleOnDesktop();
     }
 }

@@ -34,7 +34,7 @@ class BookingTransactionResource extends Resource
     protected static ?string $model = BookingTransaction::class;
 
     protected static ?string $navigationIcon = 'heroicon-o-clipboard-document-list';
-    protected static ?string $navigationLabel = 'Transaksi';
+    protected static ?string $navigationLabel = 'Transaksi Booking';
     protected static ?string $navigationGroup = 'Layanan';
     protected static ?int $navigationSort = 4;
 
